@@ -2,9 +2,6 @@
 *.im
 *.cha
 
-# Binarios compilados de parcels (VisualWorks los regenera al cargar el .pst)
-*.pcl
-
 # Archivos temporales y del sistema operativo
 *.log
 *.bak
